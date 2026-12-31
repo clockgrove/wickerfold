@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "name": "wickerfold",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=26.15.0"
+  },
+  "scripts": {
+    "check": "bash scripts/check-pack.sh"
+  },
+  "devDependencies": {
+    "@clockgrove/media-factory": "0.120.0",
+    "clockgrove": "0.605.0",
+    "wrangler": "4.176.0"
+  }
+}
