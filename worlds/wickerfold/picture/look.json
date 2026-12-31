@@ -10,8 +10,8 @@
     1024
   ],
   "token": [
-    200,
-    240
+    228,
+    260
   ],
   "sign": [
     4,
@@ -116,148 +116,148 @@
   },
   "spots": {
     "wick.ansel": [
-      422,
-      -130
+      446,
+      -128
     ],
     "wick.barrel-lane": [
-      -298,
-      304
+      -316,
+      332
     ],
     "wick.barrel-row": [
       652,
-      92
+      98
     ],
     "wick.basket-green-1": [
       -376,
-      -18
+      -12
     ],
     "wick.basket-green-2": [
       -164,
-      40
+      46
     ],
     "wick.basket-green-3": [
       -56,
-      -68
+      -62
     ],
     "wick.basket-green-4": [
       -66,
-      30
+      36
     ],
     "wick.bettany": [
-      -282,
-      176
+      -246,
+      194
     ],
     "wick.can-green-1": [
       -532,
-      -24
+      -18
     ],
     "wick.can-green-2": [
       -206,
-      28
+      34
     ],
     "wick.can-green-3": [
       -192,
-      -40
+      -34
     ],
     "wick.can-green-4": [
       -76,
-      -12
+      -6
     ],
     "wick.corwin": [
-      170,
-      152
+      172,
+      166
     ],
     "wick.crop-ansel": [
-      494,
-      -146
+      512,
+      -138
     ],
     "wick.crop-bettany": [
-      -172,
+      -128,
       182
     ],
     "wick.crop-corwin": [
       58,
-      156
+      154
     ],
     "wick.crop-dellis": [
-      4,
-      344
+      44,
+      348
     ],
     "wick.crop-green-1": [
       -450,
-      -28
+      -22
     ],
     "wick.crop-green-2": [
       -296,
-      26
+      32
     ],
     "wick.crop-green-3": [
       -120,
-      -52
+      -46
     ],
     "wick.crop-green-4": [
       14,
-      4
+      10
     ],
     "wick.crop-kestrel": [
-      272,
-      276
+      316,
+      278
     ],
     "wick.crop-nell": [
-      242,
-      -172
+      260,
+      -168
     ],
     "wick.crop-orrin": [
-      428,
-      -232
+      454,
+      -226
     ],
     "wick.crop-tamsin": [
-      340,
-      118
+      328,
+      126
     ],
     "wick.dellis": [
-      -128,
+      -86,
       372
     ],
     "wick.flask": [
       -364,
-      -80
+      -74
     ],
     "wick.kestrel": [
-      154,
-      290
+      210,
+      302
     ],
     "wick.larder": [
       -498,
-      -116
+      -110
     ],
     "wick.nell": [
-      180,
-      -178
+      202,
+      -160
     ],
     "wick.orrin": [
-      372,
-      -226
+      396,
+      -217
     ],
     "wick.satchel": [
       -316,
-      -72
+      -66
     ],
     "wick.tamsin": [
-      440,
-      134
+      420,
+      140
     ],
     "wick.weathervane": [
       604,
-      -206
+      -200
     ],
     "wick.well": [
       -314,
-      -112
+      -106
     ],
     "wick.whistle": [
       -256,
-      -80
+      -74
     ]
   },
   "places": {
@@ -269,60 +269,60 @@
   "slots": {
     "you": [
       -478,
-      278
+      284
     ],
     "things": [
       [
-        362,
-        376
+        -712,
+        294
       ]
     ],
     "people": [
       [
-        -380,
-        128
+        -376,
+        146
       ],
       [
-        122,
-        36
+        148,
+        -26
       ],
       [
-        217,
-        -24
+        264,
+        -12
       ],
       [
-        -202,
-        92
+        -568,
+        284
       ],
       [
-        38,
-        -148
+        -404,
+        296
       ],
       [
-        294,
-        -324
+        -646,
+        254
       ]
     ],
     "carried": [
       [
         70,
-        850
+        856
       ],
       [
         122,
-        866
-      ],
-      [
-        176,
-        854
-      ],
-      [
-        230,
         872
       ],
       [
+        176,
+        860
+      ],
+      [
+        230,
+        878
+      ],
+      [
         352,
-        856
+        862
       ]
     ]
   },
@@ -557,5 +557,14 @@
     "thing:wick.well": "pieces/blank.png",
     "thing:wick.whistle": "pieces/whistle.png",
     "you": "pieces/visitor-green.png"
+  },
+  "backdropLight": {
+    "place@light=bright@sky=rain": "#cfd1d2",
+    "place@light=dim@sky=clear": "#d8b9c2",
+    "place@light=dim@sky=rain": "#b8a2b1",
+    "place@light=dark@sky=clear": "#9297c2",
+    "place@light=dark@sky=rain": "#878da9",
+    "place.illuminated": "#9297c2",
+    "place.dark": "#9297c2"
   }
 }
