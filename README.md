@@ -7,14 +7,14 @@
 
 Wickerfold is a farming village for [Clockgrove](https://github.com/clockgrove/clockgrove), the engine for persistent, living worlds. Claim a bed on the green, water it and go live your life. Your crop grows, ripens and, if you leave it too long, spoils. The neighbours carry on without you too.
 
-![The village drawn in scratchy ink and watercolour: two rows of garden plots with a grower above each, a well and a crane weathervane on the green](assets/village.jpg)
+![The village drawn in scratchy ink and watercolour: a winding sandy lane and a brook, villagers beside their garden beds, a well and a heron on the weathervane](assets/village.jpg)
 
 *An AI-generated painting, assembled from the pieces in this repository.*
 
 ## What you can do
 
 - **Grow something.** Quickcress is ready in a day, copperbeans in about ten, and moonmarrow takes most of a month.
-- **Get on with the neighbours.** Twenty-four growers have plots and working days of their own. Some will water your bed if you ask.
+- **Get on with the neighbours.** Eight growers have plots and working days of their own. Some will water your bed if you ask.
 - **Trade.** Swap food for water over the fence, or sell to the Lowwater Exchange down the river.
 - **Watch the sky.** Rain waters every bed for free. The weathervane on the green reads what is falling.
 

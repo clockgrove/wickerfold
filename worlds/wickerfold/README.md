@@ -1,8 +1,8 @@
 # Wickerfold
 
-Wickerfold is a farming neighbourhood: one village space (`wick.village`) with two lanes
-of garden plots, Lantern Lane and Millbrook Row, and a green with a well, two rain barrels and a
-weathervane. Twenty-four growers (`wick.<name>`) each own one plot (`wick.plot-<name>`), whose
+Wickerfold is a farming neighbourhood: one village space (`wick.village`) with garden plots along
+Lantern Lane and Millbrook Row, and a green with a well, two rain barrels and a
+weathervane. Eight growers (`wick.<name>`), four on each lane, own one plot each (`wick.plot-<name>`), whose
 crop is an ecology plant (`wick.crop-<name>`) that starts as a seed. Each grower carries a water
 can (`wick.can-<name>`, 10 water) and an empty basket (`wick.basket-<name>`); the seed commands
 put both in the grower's inventory. The village larder (`wick.larder`) stands on the green. Crops grow [while their owners are away](https://github.com/clockgrove/clockgrove/blob/main/docs/world-and-play.md#time), ripen into a finite
@@ -41,7 +41,7 @@ The green also has four open plots that no grower owns: the Stile bed and the Ha
 carried by nobody. Visitors claim one plot each, water it from its can, harvest into its basket and
 let other visitors help. Each yields 1 seed per food and starts with 1 seed, so a visitor clears a
 spent bed and plants it again, and refills its can (up to 10 water) at the well or a barrel. A
-grower who holds no plot may claim a free one. Twelve
+grower who holds no plot may claim a free one. Five
 growers will help on one when its holder asks, each with the uses in its `helps`, such as Tamsin,
 who does all four, and Corwin, who only waters. The visitor policy sets `sharedGuests`, so
 guests share the village, and offers two narrator voices. The green's beds are at least 10 metres
@@ -94,8 +94,8 @@ one JSON line with the turn's answer, the look and its files
 ## Scenarios
 
 - `wickerfold-day`: Bettany grants Corwin watering and harvest, and the growers water at six and refill
-  at the well. Dellis, who has no grant, is refused at her plot. By one the quickcress is picked and
-  replanted. Emmeline offers Corwin 1 food for 3 water and is accepted; Hollis asks Dellis 9 water for
+  at the well. Dellis, who has no grant, is refused at Bettany's plot. By one the quickcress is picked and
+  replanted. Kestrel offers Corwin 1 food for 3 water and is accepted; Nell asks Dellis 9 water for
   1 food and is declined. Bettany sells 1 at the Lowwater Exchange. Then the weathervane reads a
   cloudburst (rain 10000), which the rule records an intent to ease.
 - `wickerfold-month`: the growers live thirty days unasked. On the eleventh the quickcress growers each
@@ -122,7 +122,7 @@ All numbers are authored choices for this world, not measurements of real crops 
 | Can | 10 water, capacity 10 | One full watering per can; a draw fills it to 10 |
 | Seed | 1 per food harvested; 1 per grower's plot at the start | Enough to replant after any harvest, and once without one |
 | Claim lapse | 35 days untended, told 7 days before | Longer than the slowest crop, which ripens late in the month on one watering, and a week to come back in |
-| Draw reach | 5 m | Beside: the barrels are 4.2 m from Merrow and Ansel; no grower starts within 5 m of the well |
+| Draw reach | 5 m | Beside: the barrels are 4.2 m from Kestrel and Ansel; no grower starts within 5 m of the well |
 | Working day, market | 06:00 to 18:00, 12:00 to 16:00 | Crops grow and ripen in the bright band |
 | One act, a rest | 5 min, 30 min | An idle grower looks up on the hour and half hour, so it answers an offer within half an hour |
 | Watering | below 3500 up to 5000, not in rain of 5000 or more | Above the growth threshold of 3000, and one can's worth |

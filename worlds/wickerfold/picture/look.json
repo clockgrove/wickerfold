@@ -1,6 +1,6 @@
 {
   "kind": "card",
-  "style": "Scratchy pen and ink over soft watercolour on rough paper. Playful gothic, a little eerie: crooked shapes, thin curling lines, spiral hills, long thin shadows. Muted purples, greys and olive greens, with orange and leaf green kept for ripe things and visitors. Signs are black planks on crooked posts, lettered by hand in bone-white capitals with small curls. Villagers are small and round-eyed with pale faces, each in their own homemade clothes of plain wool and linen with stitched patches, no two alike: a felt hat, a straw hat, a knitted cap, a headscarf or bare hair. Visitors wear one plain bright cloak.",
+  "style": "Scratchy pen and ink over soft watercolour on rough paper. Playful gothic, a little eerie: crooked shapes, thin curling lines, spiral hills, long thin shadows. One winding sandy lane, a small brook and lanterns on bent posts; things near the bottom are large and things toward the hills are small. Muted purples, greys and olive greens, with orange and leaf green kept for ripe things and visitors. Signs are black planks on crooked posts, lettered by hand in bone-white capitals with small curls. Villagers are round-eyed and rosy, each in their own homemade clothes of plain wool and linen with stitched patches, no two alike. Visitors wear one plain bright cloak.",
   "size": [
     1536,
     1024
@@ -10,8 +10,8 @@
     1024
   ],
   "token": [
-    112,
-    150
+    228,
+    260
   ],
   "sign": [
     4,
@@ -27,68 +27,36 @@
     "activity"
   ],
   "families": {
-    "wick.crop-bettany": "quickcress",
-    "wick.crop-corwin": "copperbean",
-    "wick.crop-dellis": "moonmarrow",
-    "wick.crop-emmeline": "quickcress",
-    "wick.crop-fennick": "copperbean",
-    "wick.crop-garnet": "moonmarrow",
-    "wick.crop-hollis": "quickcress",
-    "wick.crop-isolde": "copperbean",
-    "wick.crop-jory": "moonmarrow",
-    "wick.crop-kestrel": "quickcress",
-    "wick.crop-linnet": "copperbean",
-    "wick.crop-merrow": "moonmarrow",
-    "wick.crop-nell": "quickcress",
-    "wick.crop-orrin": "copperbean",
-    "wick.crop-pell": "moonmarrow",
-    "wick.crop-quill": "quickcress",
-    "wick.crop-rowan": "copperbean",
-    "wick.crop-sorrel": "moonmarrow",
-    "wick.crop-tamsin": "quickcress",
-    "wick.crop-ulla": "copperbean",
-    "wick.crop-wren": "moonmarrow",
-    "wick.crop-yarrow": "quickcress",
-    "wick.crop-zeb": "copperbean",
-    "wick.crop-ansel": "moonmarrow",
-    "wick.crop-green-1": "quickcress",
-    "wick.crop-green-2": "quickcress",
-    "wick.crop-green-3": "copperbean",
-    "wick.crop-green-4": "copperbean",
-    "wick.can-green-3": "can",
-    "wick.basket-green-3": "basket",
-    "wick.can-green-4": "can",
-    "wick.basket-green-4": "basket",
-    "wick.can-green-1": "can",
+    "wick.ansel": "old",
+    "wick.barrel-lane": "barrel-lane",
+    "wick.barrel-row": "barrel-row",
     "wick.basket-green-1": "basket",
-    "wick.can-green-2": "can",
     "wick.basket-green-2": "basket",
-    "wick.barrel-lane": "barrel",
-    "wick.barrel-row": "barrel",
-    "wick.bettany": "average",
-    "wick.corwin": "tall",
-    "wick.dellis": "round",
-    "wick.emmeline": "old",
-    "wick.fennick": "child",
-    "wick.garnet": "bearded",
-    "wick.hollis": "plaits",
-    "wick.isolde": "spectacles",
-    "wick.jory": "average",
-    "wick.kestrel": "tall",
-    "wick.linnet": "round",
-    "wick.merrow": "old",
-    "wick.nell": "child",
-    "wick.orrin": "bearded",
-    "wick.pell": "plaits",
-    "wick.quill": "spectacles",
-    "wick.rowan": "average",
-    "wick.sorrel": "tall",
-    "wick.tamsin": "round",
-    "wick.ulla": "old",
-    "wick.wren": "child",
-    "wick.yarrow": "bearded",
-    "wick.zeb": "plaits",
-    "wick.ansel": "spectacles"
+    "wick.basket-green-3": "basket",
+    "wick.basket-green-4": "basket",
+    "wick.bettany": "round",
+    "wick.can-green-1": "can",
+    "wick.can-green-2": "can",
+    "wick.can-green-3": "can",
+    "wick.can-green-4": "can",
+    "wick.corwin": "bearded",
+    "wick.crop-ansel": "moonmarrow-far",
+    "wick.crop-bettany": "quickcress-near",
+    "wick.crop-corwin": "copperbean-near",
+    "wick.crop-dellis": "moonmarrow-near",
+    "wick.crop-green-1": "quickcress-middle",
+    "wick.crop-green-2": "quickcress-middle",
+    "wick.crop-green-3": "copperbean-middle",
+    "wick.crop-green-4": "copperbean-middle",
+    "wick.crop-kestrel": "quickcress-near",
+    "wick.crop-nell": "quickcress-far",
+    "wick.crop-orrin": "copperbean-far",
+    "wick.crop-tamsin": "quickcress-middle",
+    "wick.dellis": "spectacles",
+    "wick.kestrel": "child",
+    "wick.nell": "average",
+    "wick.orrin": "tall",
+    "wick.tamsin": "plaits"
   },
   "backdropLettering": {
     "place.dark": [
@@ -147,181 +115,149 @@
     ]
   },
   "spots": {
-    "wick.crop-nell": [
-      -633,
-      145
-    ],
-    "wick.crop-orrin": [
-      -525,
-      145
-    ],
-    "wick.crop-pell": [
-      -417,
-      145
-    ],
-    "wick.crop-quill": [
-      -309,
-      145
-    ],
-    "wick.crop-rowan": [
-      -201,
-      145
-    ],
-    "wick.crop-sorrel": [
-      -93,
-      145
-    ],
-    "wick.crop-tamsin": [
-      15,
-      145
-    ],
-    "wick.crop-ulla": [
-      123,
-      145
-    ],
-    "wick.crop-wren": [
-      231,
-      145
-    ],
-    "wick.crop-yarrow": [
-      339,
-      145
-    ],
-    "wick.crop-zeb": [
-      447,
-      145
-    ],
-    "wick.crop-ansel": [
-      555,
-      145
-    ],
-    "wick.crop-bettany": [
-      -633,
-      398
-    ],
-    "wick.crop-corwin": [
-      -525,
-      398
-    ],
-    "wick.crop-dellis": [
-      -417,
-      398
-    ],
-    "wick.crop-emmeline": [
-      -309,
-      398
-    ],
-    "wick.crop-fennick": [
-      -201,
-      398
-    ],
-    "wick.crop-garnet": [
-      -93,
-      398
-    ],
-    "wick.crop-hollis": [
-      15,
-      398
-    ],
-    "wick.crop-isolde": [
-      123,
-      398
-    ],
-    "wick.crop-jory": [
-      231,
-      398
-    ],
-    "wick.crop-kestrel": [
-      339,
-      398
-    ],
-    "wick.crop-linnet": [
-      447,
-      398
-    ],
-    "wick.crop-merrow": [
-      555,
-      398
-    ],
-    "wick.crop-green-3": [
-      -394,
-      -246
-    ],
-    "wick.can-green-3": [
-      -312,
-      -300
-    ],
-    "wick.basket-green-3": [
-      -312,
-      -240
-    ],
-    "wick.crop-green-4": [
-      -212,
-      -246
-    ],
-    "wick.can-green-4": [
-      -130,
-      -300
-    ],
-    "wick.basket-green-4": [
-      -130,
-      -240
-    ],
-    "wick.crop-green-1": [
-      -394,
-      -120
-    ],
-    "wick.can-green-1": [
-      -312,
-      -174
-    ],
-    "wick.basket-green-1": [
-      -312,
-      -114
-    ],
-    "wick.crop-green-2": [
-      -212,
-      -120
-    ],
-    "wick.can-green-2": [
-      -130,
-      -174
-    ],
-    "wick.basket-green-2": [
-      -130,
-      -114
-    ],
-    "wick.barrel-row": [
-      680,
-      151
+    "wick.ansel": [
+      446,
+      -128
     ],
     "wick.barrel-lane": [
-      680,
-      403
+      -316,
+      332
     ],
-    "wick.larder": [
-      132,
-      -162
+    "wick.barrel-row": [
+      652,
+      98
     ],
-    "wick.well": [
-      0,
-      -197
+    "wick.basket-green-1": [
+      -376,
+      -12
     ],
-    "wick.weathervane": [
-      272,
-      -187
+    "wick.basket-green-2": [
+      -164,
+      46
+    ],
+    "wick.basket-green-3": [
+      -56,
+      -62
+    ],
+    "wick.basket-green-4": [
+      -66,
+      36
+    ],
+    "wick.bettany": [
+      -246,
+      194
+    ],
+    "wick.can-green-1": [
+      -532,
+      -18
+    ],
+    "wick.can-green-2": [
+      -206,
+      34
+    ],
+    "wick.can-green-3": [
+      -192,
+      -34
+    ],
+    "wick.can-green-4": [
+      -76,
+      -6
+    ],
+    "wick.corwin": [
+      172,
+      166
+    ],
+    "wick.crop-ansel": [
+      512,
+      -138
+    ],
+    "wick.crop-bettany": [
+      -128,
+      182
+    ],
+    "wick.crop-corwin": [
+      58,
+      154
+    ],
+    "wick.crop-dellis": [
+      44,
+      348
+    ],
+    "wick.crop-green-1": [
+      -450,
+      -22
+    ],
+    "wick.crop-green-2": [
+      -296,
+      32
+    ],
+    "wick.crop-green-3": [
+      -120,
+      -46
+    ],
+    "wick.crop-green-4": [
+      14,
+      10
+    ],
+    "wick.crop-kestrel": [
+      316,
+      278
+    ],
+    "wick.crop-nell": [
+      260,
+      -168
+    ],
+    "wick.crop-orrin": [
+      454,
+      -226
+    ],
+    "wick.crop-tamsin": [
+      328,
+      126
+    ],
+    "wick.dellis": [
+      -86,
+      372
     ],
     "wick.flask": [
-      192,
-      -119
+      -364,
+      -74
+    ],
+    "wick.kestrel": [
+      210,
+      302
+    ],
+    "wick.larder": [
+      -498,
+      -110
+    ],
+    "wick.nell": [
+      202,
+      -160
+    ],
+    "wick.orrin": [
+      396,
+      -217
     ],
     "wick.satchel": [
-      254,
-      -115
+      -316,
+      -66
+    ],
+    "wick.tamsin": [
+      420,
+      140
+    ],
+    "wick.weathervane": [
+      604,
+      -200
+    ],
+    "wick.well": [
+      -314,
+      -106
     ],
     "wick.whistle": [
-      320,
-      -119
+      -256,
+      -74
     ]
   },
   "places": {
@@ -332,249 +268,270 @@
   },
   "slots": {
     "you": [
-      422,
-      -107
+      -478,
+      284
     ],
     "things": [
       [
-        362,
-        -197
-      ],
-      [
-        412,
-        -197
+        -712,
+        294
       ]
     ],
     "people": [
       [
-        -579,
-        76
+        -376,
+        146
       ],
       [
-        -471,
-        76
+        148,
+        -26
       ],
       [
-        -363,
-        76
+        264,
+        -12
       ],
       [
-        -255,
-        51
+        -568,
+        284
       ],
       [
-        -147,
-        51
+        -404,
+        296
       ],
       [
-        -39,
-        51
-      ],
-      [
-        69,
-        51
-      ],
-      [
-        177,
-        51
-      ],
-      [
-        285,
-        51
-      ],
-      [
-        393,
-        51
-      ],
-      [
-        501,
-        51
-      ],
-      [
-        609,
-        51
-      ],
-      [
-        -579,
-        330
-      ],
-      [
-        -471,
-        330
-      ],
-      [
-        -363,
-        330
-      ],
-      [
-        -255,
-        308
-      ],
-      [
-        -147,
-        308
-      ],
-      [
-        -39,
-        308
-      ],
-      [
-        69,
-        308
-      ],
-      [
-        177,
-        308
-      ],
-      [
-        285,
-        308
-      ],
-      [
-        393,
-        308
-      ],
-      [
-        501,
-        308
-      ],
-      [
-        609,
-        308
-      ],
-      [
-        522,
-        -107
-      ],
-      [
-        602,
-        -107
-      ],
-      [
-        682,
-        -107
-      ],
-      [
-        482,
-        -197
-      ],
-      [
-        562,
-        -197
-      ],
-      [
-        642,
-        -197
+        -646,
+        254
       ]
     ],
     "carried": [
       [
-        1160,
-        206
+        70,
+        856
       ],
       [
-        1220,
-        206
+        122,
+        872
       ],
       [
-        1280,
-        206
+        176,
+        860
       ],
       [
-        1340,
-        206
+        230,
+        878
       ],
       [
-        1400,
-        206
+        352,
+        862
       ]
     ]
   },
   "pieces": {
     "family:average": "pieces/grower-average.png",
-    "family:barrel": "pieces/barrel-empty.png",
-    "family:barrel@store=empty": "pieces/barrel-empty.png",
-    "family:barrel@store=full": "pieces/barrel-full.png",
-    "family:barrel@store=partly%20full": "pieces/barrel-half.png",
+    "family:barrel-lane": "pieces/barrel-lane-empty.png",
+    "family:barrel-lane@store=empty": "pieces/barrel-lane-empty.png",
+    "family:barrel-lane@store=full": "pieces/barrel-lane-full.png",
+    "family:barrel-lane@store=partly%20full": "pieces/barrel-lane-half.png",
+    "family:barrel-row": "pieces/barrel-row-empty.png",
+    "family:barrel-row@store=empty": "pieces/barrel-row-empty.png",
+    "family:barrel-row@store=full": "pieces/barrel-row-full.png",
+    "family:barrel-row@store=partly%20full": "pieces/barrel-row-half.png",
     "family:basket": "pieces/basket-empty.png",
     "family:basket@store=empty": "pieces/basket-empty.png",
     "family:basket@store=not%20empty": "pieces/basket-full.png",
     "family:bearded": "pieces/grower-bearded.png",
     "family:can": "pieces/can.png",
     "family:child": "pieces/grower-child.png",
-    "family:copperbean": "pieces/copperbean-bed.png",
-    "family:copperbean@growth=leafing@soil=dry": "pieces/copperbean-leafing-dry.png",
-    "family:copperbean@growth=leafing@soil=dry@store=empty": "pieces/copperbean-leafing-dry.png",
-    "family:copperbean@growth=leafing@soil=wet": "pieces/copperbean-leafing-wet.png",
-    "family:copperbean@growth=leafing@soil=wet@store=empty": "pieces/copperbean-leafing-wet.png",
-    "family:copperbean@growth=ripe@harvest=bare@soil=dry": "pieces/copperbean-picked-dry.png",
-    "family:copperbean@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/copperbean-picked-dry.png",
-    "family:copperbean@growth=ripe@harvest=bare@soil=wet": "pieces/copperbean-picked-wet.png",
-    "family:copperbean@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/copperbean-picked-wet.png",
-    "family:copperbean@growth=ripe@soil=dry": "pieces/copperbean-ripe-dry.png",
-    "family:copperbean@growth=ripe@soil=dry@store=not%20empty": "pieces/copperbean-ripe-dry.png",
-    "family:copperbean@growth=ripe@soil=wet": "pieces/copperbean-ripe-wet.png",
-    "family:copperbean@growth=ripe@soil=wet@store=not%20empty": "pieces/copperbean-ripe-wet.png",
-    "family:copperbean@growth=seed@soil=dry": "pieces/copperbean-seed-dry.png",
-    "family:copperbean@growth=seed@soil=dry@store=empty": "pieces/copperbean-seed-dry.png",
-    "family:copperbean@growth=seed@soil=wet": "pieces/copperbean-seed-wet.png",
-    "family:copperbean@growth=seed@soil=wet@store=empty": "pieces/copperbean-seed-wet.png",
-    "family:copperbean@growth=spoiled@harvest=bare@soil=dry": "pieces/copperbean-spoiled-dry.png",
-    "family:copperbean@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/copperbean-spoiled-dry.png",
-    "family:copperbean@growth=spoiled@harvest=bare@soil=wet": "pieces/copperbean-spoiled-wet.png",
-    "family:copperbean@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/copperbean-spoiled-wet.png",
-    "family:copperbean@growth=sprout@soil=dry": "pieces/copperbean-sprout-dry.png",
-    "family:copperbean@growth=sprout@soil=dry@store=empty": "pieces/copperbean-sprout-dry.png",
-    "family:copperbean@growth=sprout@soil=wet": "pieces/copperbean-sprout-wet.png",
-    "family:copperbean@growth=sprout@soil=wet@store=empty": "pieces/copperbean-sprout-wet.png",
-    "family:moonmarrow": "pieces/moonmarrow-bed.png",
-    "family:moonmarrow@growth=leafing@soil=dry": "pieces/moonmarrow-leafing-dry.png",
-    "family:moonmarrow@growth=leafing@soil=dry@store=empty": "pieces/moonmarrow-leafing-dry.png",
-    "family:moonmarrow@growth=leafing@soil=wet": "pieces/moonmarrow-leafing-wet.png",
-    "family:moonmarrow@growth=leafing@soil=wet@store=empty": "pieces/moonmarrow-leafing-wet.png",
-    "family:moonmarrow@growth=ripe@harvest=bare@soil=dry": "pieces/moonmarrow-picked-dry.png",
-    "family:moonmarrow@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/moonmarrow-picked-dry.png",
-    "family:moonmarrow@growth=ripe@harvest=bare@soil=wet": "pieces/moonmarrow-picked-wet.png",
-    "family:moonmarrow@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/moonmarrow-picked-wet.png",
-    "family:moonmarrow@growth=ripe@soil=dry": "pieces/moonmarrow-ripe-dry.png",
-    "family:moonmarrow@growth=ripe@soil=dry@store=not%20empty": "pieces/moonmarrow-ripe-dry.png",
-    "family:moonmarrow@growth=ripe@soil=wet": "pieces/moonmarrow-ripe-wet.png",
-    "family:moonmarrow@growth=ripe@soil=wet@store=not%20empty": "pieces/moonmarrow-ripe-wet.png",
-    "family:moonmarrow@growth=seed@soil=dry": "pieces/moonmarrow-seed-dry.png",
-    "family:moonmarrow@growth=seed@soil=dry@store=empty": "pieces/moonmarrow-seed-dry.png",
-    "family:moonmarrow@growth=seed@soil=wet": "pieces/moonmarrow-seed-wet.png",
-    "family:moonmarrow@growth=seed@soil=wet@store=empty": "pieces/moonmarrow-seed-wet.png",
-    "family:moonmarrow@growth=spoiled@harvest=bare@soil=dry": "pieces/moonmarrow-spoiled-dry.png",
-    "family:moonmarrow@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/moonmarrow-spoiled-dry.png",
-    "family:moonmarrow@growth=spoiled@harvest=bare@soil=wet": "pieces/moonmarrow-spoiled-wet.png",
-    "family:moonmarrow@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/moonmarrow-spoiled-wet.png",
-    "family:moonmarrow@growth=sprout@soil=dry": "pieces/moonmarrow-sprout-dry.png",
-    "family:moonmarrow@growth=sprout@soil=dry@store=empty": "pieces/moonmarrow-sprout-dry.png",
-    "family:moonmarrow@growth=sprout@soil=wet": "pieces/moonmarrow-sprout-wet.png",
-    "family:moonmarrow@growth=sprout@soil=wet@store=empty": "pieces/moonmarrow-sprout-wet.png",
+    "family:copperbean-far": "pieces/copperbean-far-bed.png",
+    "family:copperbean-far@growth=leafing@soil=dry": "pieces/copperbean-far-leafing-dry.png",
+    "family:copperbean-far@growth=leafing@soil=dry@store=empty": "pieces/copperbean-far-leafing-dry.png",
+    "family:copperbean-far@growth=leafing@soil=wet": "pieces/copperbean-far-leafing-wet.png",
+    "family:copperbean-far@growth=leafing@soil=wet@store=empty": "pieces/copperbean-far-leafing-wet.png",
+    "family:copperbean-far@growth=ripe@harvest=bare@soil=dry": "pieces/copperbean-far-picked-dry.png",
+    "family:copperbean-far@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/copperbean-far-picked-dry.png",
+    "family:copperbean-far@growth=ripe@harvest=bare@soil=wet": "pieces/copperbean-far-picked-wet.png",
+    "family:copperbean-far@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/copperbean-far-picked-wet.png",
+    "family:copperbean-far@growth=ripe@soil=dry": "pieces/copperbean-far-ripe-dry.png",
+    "family:copperbean-far@growth=ripe@soil=dry@store=not%20empty": "pieces/copperbean-far-ripe-dry.png",
+    "family:copperbean-far@growth=ripe@soil=wet": "pieces/copperbean-far-ripe-wet.png",
+    "family:copperbean-far@growth=ripe@soil=wet@store=not%20empty": "pieces/copperbean-far-ripe-wet.png",
+    "family:copperbean-far@growth=seed@soil=dry": "pieces/copperbean-far-seed-dry.png",
+    "family:copperbean-far@growth=seed@soil=dry@store=empty": "pieces/copperbean-far-seed-dry.png",
+    "family:copperbean-far@growth=seed@soil=wet": "pieces/copperbean-far-seed-wet.png",
+    "family:copperbean-far@growth=seed@soil=wet@store=empty": "pieces/copperbean-far-seed-wet.png",
+    "family:copperbean-far@growth=spoiled@harvest=bare@soil=dry": "pieces/copperbean-far-spoiled-dry.png",
+    "family:copperbean-far@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/copperbean-far-spoiled-dry.png",
+    "family:copperbean-far@growth=spoiled@harvest=bare@soil=wet": "pieces/copperbean-far-spoiled-wet.png",
+    "family:copperbean-far@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/copperbean-far-spoiled-wet.png",
+    "family:copperbean-far@growth=sprout@soil=dry": "pieces/copperbean-far-sprout-dry.png",
+    "family:copperbean-far@growth=sprout@soil=dry@store=empty": "pieces/copperbean-far-sprout-dry.png",
+    "family:copperbean-far@growth=sprout@soil=wet": "pieces/copperbean-far-sprout-wet.png",
+    "family:copperbean-far@growth=sprout@soil=wet@store=empty": "pieces/copperbean-far-sprout-wet.png",
+    "family:copperbean-middle": "pieces/copperbean-middle-bed.png",
+    "family:copperbean-middle@growth=leafing@soil=dry": "pieces/copperbean-middle-leafing-dry.png",
+    "family:copperbean-middle@growth=leafing@soil=dry@store=empty": "pieces/copperbean-middle-leafing-dry.png",
+    "family:copperbean-middle@growth=leafing@soil=wet": "pieces/copperbean-middle-leafing-wet.png",
+    "family:copperbean-middle@growth=leafing@soil=wet@store=empty": "pieces/copperbean-middle-leafing-wet.png",
+    "family:copperbean-middle@growth=ripe@harvest=bare@soil=dry": "pieces/copperbean-middle-picked-dry.png",
+    "family:copperbean-middle@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/copperbean-middle-picked-dry.png",
+    "family:copperbean-middle@growth=ripe@harvest=bare@soil=wet": "pieces/copperbean-middle-picked-wet.png",
+    "family:copperbean-middle@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/copperbean-middle-picked-wet.png",
+    "family:copperbean-middle@growth=ripe@soil=dry": "pieces/copperbean-middle-ripe-dry.png",
+    "family:copperbean-middle@growth=ripe@soil=dry@store=not%20empty": "pieces/copperbean-middle-ripe-dry.png",
+    "family:copperbean-middle@growth=ripe@soil=wet": "pieces/copperbean-middle-ripe-wet.png",
+    "family:copperbean-middle@growth=ripe@soil=wet@store=not%20empty": "pieces/copperbean-middle-ripe-wet.png",
+    "family:copperbean-middle@growth=seed@soil=dry": "pieces/copperbean-middle-seed-dry.png",
+    "family:copperbean-middle@growth=seed@soil=dry@store=empty": "pieces/copperbean-middle-seed-dry.png",
+    "family:copperbean-middle@growth=seed@soil=wet": "pieces/copperbean-middle-seed-wet.png",
+    "family:copperbean-middle@growth=seed@soil=wet@store=empty": "pieces/copperbean-middle-seed-wet.png",
+    "family:copperbean-middle@growth=spoiled@harvest=bare@soil=dry": "pieces/copperbean-middle-spoiled-dry.png",
+    "family:copperbean-middle@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/copperbean-middle-spoiled-dry.png",
+    "family:copperbean-middle@growth=spoiled@harvest=bare@soil=wet": "pieces/copperbean-middle-spoiled-wet.png",
+    "family:copperbean-middle@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/copperbean-middle-spoiled-wet.png",
+    "family:copperbean-middle@growth=sprout@soil=dry": "pieces/copperbean-middle-sprout-dry.png",
+    "family:copperbean-middle@growth=sprout@soil=dry@store=empty": "pieces/copperbean-middle-sprout-dry.png",
+    "family:copperbean-middle@growth=sprout@soil=wet": "pieces/copperbean-middle-sprout-wet.png",
+    "family:copperbean-middle@growth=sprout@soil=wet@store=empty": "pieces/copperbean-middle-sprout-wet.png",
+    "family:copperbean-near": "pieces/copperbean-near-bed.png",
+    "family:copperbean-near@growth=leafing@soil=dry": "pieces/copperbean-near-leafing-dry.png",
+    "family:copperbean-near@growth=leafing@soil=dry@store=empty": "pieces/copperbean-near-leafing-dry.png",
+    "family:copperbean-near@growth=leafing@soil=wet": "pieces/copperbean-near-leafing-wet.png",
+    "family:copperbean-near@growth=leafing@soil=wet@store=empty": "pieces/copperbean-near-leafing-wet.png",
+    "family:copperbean-near@growth=ripe@harvest=bare@soil=dry": "pieces/copperbean-near-picked-dry.png",
+    "family:copperbean-near@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/copperbean-near-picked-dry.png",
+    "family:copperbean-near@growth=ripe@harvest=bare@soil=wet": "pieces/copperbean-near-picked-wet.png",
+    "family:copperbean-near@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/copperbean-near-picked-wet.png",
+    "family:copperbean-near@growth=ripe@soil=dry": "pieces/copperbean-near-ripe-dry.png",
+    "family:copperbean-near@growth=ripe@soil=dry@store=not%20empty": "pieces/copperbean-near-ripe-dry.png",
+    "family:copperbean-near@growth=ripe@soil=wet": "pieces/copperbean-near-ripe-wet.png",
+    "family:copperbean-near@growth=ripe@soil=wet@store=not%20empty": "pieces/copperbean-near-ripe-wet.png",
+    "family:copperbean-near@growth=seed@soil=dry": "pieces/copperbean-near-seed-dry.png",
+    "family:copperbean-near@growth=seed@soil=dry@store=empty": "pieces/copperbean-near-seed-dry.png",
+    "family:copperbean-near@growth=seed@soil=wet": "pieces/copperbean-near-seed-wet.png",
+    "family:copperbean-near@growth=seed@soil=wet@store=empty": "pieces/copperbean-near-seed-wet.png",
+    "family:copperbean-near@growth=spoiled@harvest=bare@soil=dry": "pieces/copperbean-near-spoiled-dry.png",
+    "family:copperbean-near@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/copperbean-near-spoiled-dry.png",
+    "family:copperbean-near@growth=spoiled@harvest=bare@soil=wet": "pieces/copperbean-near-spoiled-wet.png",
+    "family:copperbean-near@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/copperbean-near-spoiled-wet.png",
+    "family:copperbean-near@growth=sprout@soil=dry": "pieces/copperbean-near-sprout-dry.png",
+    "family:copperbean-near@growth=sprout@soil=dry@store=empty": "pieces/copperbean-near-sprout-dry.png",
+    "family:copperbean-near@growth=sprout@soil=wet": "pieces/copperbean-near-sprout-wet.png",
+    "family:copperbean-near@growth=sprout@soil=wet@store=empty": "pieces/copperbean-near-sprout-wet.png",
+    "family:moonmarrow-far": "pieces/moonmarrow-far-bed.png",
+    "family:moonmarrow-far@growth=leafing@soil=dry": "pieces/moonmarrow-far-leafing-dry.png",
+    "family:moonmarrow-far@growth=leafing@soil=dry@store=empty": "pieces/moonmarrow-far-leafing-dry.png",
+    "family:moonmarrow-far@growth=leafing@soil=wet": "pieces/moonmarrow-far-leafing-wet.png",
+    "family:moonmarrow-far@growth=leafing@soil=wet@store=empty": "pieces/moonmarrow-far-leafing-wet.png",
+    "family:moonmarrow-far@growth=ripe@harvest=bare@soil=dry": "pieces/moonmarrow-far-picked-dry.png",
+    "family:moonmarrow-far@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/moonmarrow-far-picked-dry.png",
+    "family:moonmarrow-far@growth=ripe@harvest=bare@soil=wet": "pieces/moonmarrow-far-picked-wet.png",
+    "family:moonmarrow-far@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/moonmarrow-far-picked-wet.png",
+    "family:moonmarrow-far@growth=ripe@soil=dry": "pieces/moonmarrow-far-ripe-dry.png",
+    "family:moonmarrow-far@growth=ripe@soil=dry@store=not%20empty": "pieces/moonmarrow-far-ripe-dry.png",
+    "family:moonmarrow-far@growth=ripe@soil=wet": "pieces/moonmarrow-far-ripe-wet.png",
+    "family:moonmarrow-far@growth=ripe@soil=wet@store=not%20empty": "pieces/moonmarrow-far-ripe-wet.png",
+    "family:moonmarrow-far@growth=seed@soil=dry": "pieces/moonmarrow-far-seed-dry.png",
+    "family:moonmarrow-far@growth=seed@soil=dry@store=empty": "pieces/moonmarrow-far-seed-dry.png",
+    "family:moonmarrow-far@growth=seed@soil=wet": "pieces/moonmarrow-far-seed-wet.png",
+    "family:moonmarrow-far@growth=seed@soil=wet@store=empty": "pieces/moonmarrow-far-seed-wet.png",
+    "family:moonmarrow-far@growth=spoiled@harvest=bare@soil=dry": "pieces/moonmarrow-far-spoiled-dry.png",
+    "family:moonmarrow-far@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/moonmarrow-far-spoiled-dry.png",
+    "family:moonmarrow-far@growth=spoiled@harvest=bare@soil=wet": "pieces/moonmarrow-far-spoiled-wet.png",
+    "family:moonmarrow-far@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/moonmarrow-far-spoiled-wet.png",
+    "family:moonmarrow-far@growth=sprout@soil=dry": "pieces/moonmarrow-far-sprout-dry.png",
+    "family:moonmarrow-far@growth=sprout@soil=dry@store=empty": "pieces/moonmarrow-far-sprout-dry.png",
+    "family:moonmarrow-far@growth=sprout@soil=wet": "pieces/moonmarrow-far-sprout-wet.png",
+    "family:moonmarrow-far@growth=sprout@soil=wet@store=empty": "pieces/moonmarrow-far-sprout-wet.png",
+    "family:moonmarrow-near": "pieces/moonmarrow-near-bed.png",
+    "family:moonmarrow-near@growth=leafing@soil=dry": "pieces/moonmarrow-near-leafing-dry.png",
+    "family:moonmarrow-near@growth=leafing@soil=dry@store=empty": "pieces/moonmarrow-near-leafing-dry.png",
+    "family:moonmarrow-near@growth=leafing@soil=wet": "pieces/moonmarrow-near-leafing-wet.png",
+    "family:moonmarrow-near@growth=leafing@soil=wet@store=empty": "pieces/moonmarrow-near-leafing-wet.png",
+    "family:moonmarrow-near@growth=ripe@harvest=bare@soil=dry": "pieces/moonmarrow-near-picked-dry.png",
+    "family:moonmarrow-near@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/moonmarrow-near-picked-dry.png",
+    "family:moonmarrow-near@growth=ripe@harvest=bare@soil=wet": "pieces/moonmarrow-near-picked-wet.png",
+    "family:moonmarrow-near@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/moonmarrow-near-picked-wet.png",
+    "family:moonmarrow-near@growth=ripe@soil=dry": "pieces/moonmarrow-near-ripe-dry.png",
+    "family:moonmarrow-near@growth=ripe@soil=dry@store=not%20empty": "pieces/moonmarrow-near-ripe-dry.png",
+    "family:moonmarrow-near@growth=ripe@soil=wet": "pieces/moonmarrow-near-ripe-wet.png",
+    "family:moonmarrow-near@growth=ripe@soil=wet@store=not%20empty": "pieces/moonmarrow-near-ripe-wet.png",
+    "family:moonmarrow-near@growth=seed@soil=dry": "pieces/moonmarrow-near-seed-dry.png",
+    "family:moonmarrow-near@growth=seed@soil=dry@store=empty": "pieces/moonmarrow-near-seed-dry.png",
+    "family:moonmarrow-near@growth=seed@soil=wet": "pieces/moonmarrow-near-seed-wet.png",
+    "family:moonmarrow-near@growth=seed@soil=wet@store=empty": "pieces/moonmarrow-near-seed-wet.png",
+    "family:moonmarrow-near@growth=spoiled@harvest=bare@soil=dry": "pieces/moonmarrow-near-spoiled-dry.png",
+    "family:moonmarrow-near@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/moonmarrow-near-spoiled-dry.png",
+    "family:moonmarrow-near@growth=spoiled@harvest=bare@soil=wet": "pieces/moonmarrow-near-spoiled-wet.png",
+    "family:moonmarrow-near@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/moonmarrow-near-spoiled-wet.png",
+    "family:moonmarrow-near@growth=sprout@soil=dry": "pieces/moonmarrow-near-sprout-dry.png",
+    "family:moonmarrow-near@growth=sprout@soil=dry@store=empty": "pieces/moonmarrow-near-sprout-dry.png",
+    "family:moonmarrow-near@growth=sprout@soil=wet": "pieces/moonmarrow-near-sprout-wet.png",
+    "family:moonmarrow-near@growth=sprout@soil=wet@store=empty": "pieces/moonmarrow-near-sprout-wet.png",
     "family:old": "pieces/grower-old.png",
     "family:plaits": "pieces/grower-plaits.png",
-    "family:quickcress": "pieces/quickcress-bed.png",
-    "family:quickcress@growth=ripe@harvest=bare@soil=dry": "pieces/quickcress-picked-dry.png",
-    "family:quickcress@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/quickcress-picked-dry.png",
-    "family:quickcress@growth=ripe@harvest=bare@soil=wet": "pieces/quickcress-picked-wet.png",
-    "family:quickcress@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/quickcress-picked-wet.png",
-    "family:quickcress@growth=ripe@soil=dry": "pieces/quickcress-ripe-dry.png",
-    "family:quickcress@growth=ripe@soil=dry@store=not%20empty": "pieces/quickcress-ripe-dry.png",
-    "family:quickcress@growth=ripe@soil=wet": "pieces/quickcress-ripe-wet.png",
-    "family:quickcress@growth=ripe@soil=wet@store=not%20empty": "pieces/quickcress-ripe-wet.png",
-    "family:quickcress@growth=seed@soil=dry": "pieces/quickcress-seed-dry.png",
-    "family:quickcress@growth=seed@soil=dry@store=empty": "pieces/quickcress-seed-dry.png",
-    "family:quickcress@growth=seed@soil=wet": "pieces/quickcress-seed-wet.png",
-    "family:quickcress@growth=seed@soil=wet@store=empty": "pieces/quickcress-seed-wet.png",
-    "family:quickcress@growth=spoiled@harvest=bare@soil=dry": "pieces/quickcress-spoiled-dry.png",
-    "family:quickcress@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/quickcress-spoiled-dry.png",
-    "family:quickcress@growth=spoiled@harvest=bare@soil=wet": "pieces/quickcress-spoiled-wet.png",
-    "family:quickcress@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/quickcress-spoiled-wet.png",
-    "family:quickcress@growth=sprout@soil=dry": "pieces/quickcress-sprout-dry.png",
-    "family:quickcress@growth=sprout@soil=dry@store=empty": "pieces/quickcress-sprout-dry.png",
-    "family:quickcress@growth=sprout@soil=wet": "pieces/quickcress-sprout-wet.png",
-    "family:quickcress@growth=sprout@soil=wet@store=empty": "pieces/quickcress-sprout-wet.png",
+    "family:quickcress-far": "pieces/quickcress-far-bed.png",
+    "family:quickcress-far@growth=ripe@harvest=bare@soil=dry": "pieces/quickcress-far-picked-dry.png",
+    "family:quickcress-far@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/quickcress-far-picked-dry.png",
+    "family:quickcress-far@growth=ripe@harvest=bare@soil=wet": "pieces/quickcress-far-picked-wet.png",
+    "family:quickcress-far@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/quickcress-far-picked-wet.png",
+    "family:quickcress-far@growth=ripe@soil=dry": "pieces/quickcress-far-ripe-dry.png",
+    "family:quickcress-far@growth=ripe@soil=dry@store=not%20empty": "pieces/quickcress-far-ripe-dry.png",
+    "family:quickcress-far@growth=ripe@soil=wet": "pieces/quickcress-far-ripe-wet.png",
+    "family:quickcress-far@growth=ripe@soil=wet@store=not%20empty": "pieces/quickcress-far-ripe-wet.png",
+    "family:quickcress-far@growth=seed@soil=dry": "pieces/quickcress-far-seed-dry.png",
+    "family:quickcress-far@growth=seed@soil=dry@store=empty": "pieces/quickcress-far-seed-dry.png",
+    "family:quickcress-far@growth=seed@soil=wet": "pieces/quickcress-far-seed-wet.png",
+    "family:quickcress-far@growth=seed@soil=wet@store=empty": "pieces/quickcress-far-seed-wet.png",
+    "family:quickcress-far@growth=spoiled@harvest=bare@soil=dry": "pieces/quickcress-far-spoiled-dry.png",
+    "family:quickcress-far@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/quickcress-far-spoiled-dry.png",
+    "family:quickcress-far@growth=spoiled@harvest=bare@soil=wet": "pieces/quickcress-far-spoiled-wet.png",
+    "family:quickcress-far@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/quickcress-far-spoiled-wet.png",
+    "family:quickcress-far@growth=sprout@soil=dry": "pieces/quickcress-far-sprout-dry.png",
+    "family:quickcress-far@growth=sprout@soil=dry@store=empty": "pieces/quickcress-far-sprout-dry.png",
+    "family:quickcress-far@growth=sprout@soil=wet": "pieces/quickcress-far-sprout-wet.png",
+    "family:quickcress-far@growth=sprout@soil=wet@store=empty": "pieces/quickcress-far-sprout-wet.png",
+    "family:quickcress-middle": "pieces/quickcress-middle-bed.png",
+    "family:quickcress-middle@growth=ripe@harvest=bare@soil=dry": "pieces/quickcress-middle-picked-dry.png",
+    "family:quickcress-middle@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/quickcress-middle-picked-dry.png",
+    "family:quickcress-middle@growth=ripe@harvest=bare@soil=wet": "pieces/quickcress-middle-picked-wet.png",
+    "family:quickcress-middle@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/quickcress-middle-picked-wet.png",
+    "family:quickcress-middle@growth=ripe@soil=dry": "pieces/quickcress-middle-ripe-dry.png",
+    "family:quickcress-middle@growth=ripe@soil=dry@store=not%20empty": "pieces/quickcress-middle-ripe-dry.png",
+    "family:quickcress-middle@growth=ripe@soil=wet": "pieces/quickcress-middle-ripe-wet.png",
+    "family:quickcress-middle@growth=ripe@soil=wet@store=not%20empty": "pieces/quickcress-middle-ripe-wet.png",
+    "family:quickcress-middle@growth=seed@soil=dry": "pieces/quickcress-middle-seed-dry.png",
+    "family:quickcress-middle@growth=seed@soil=dry@store=empty": "pieces/quickcress-middle-seed-dry.png",
+    "family:quickcress-middle@growth=seed@soil=wet": "pieces/quickcress-middle-seed-wet.png",
+    "family:quickcress-middle@growth=seed@soil=wet@store=empty": "pieces/quickcress-middle-seed-wet.png",
+    "family:quickcress-middle@growth=spoiled@harvest=bare@soil=dry": "pieces/quickcress-middle-spoiled-dry.png",
+    "family:quickcress-middle@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/quickcress-middle-spoiled-dry.png",
+    "family:quickcress-middle@growth=spoiled@harvest=bare@soil=wet": "pieces/quickcress-middle-spoiled-wet.png",
+    "family:quickcress-middle@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/quickcress-middle-spoiled-wet.png",
+    "family:quickcress-middle@growth=sprout@soil=dry": "pieces/quickcress-middle-sprout-dry.png",
+    "family:quickcress-middle@growth=sprout@soil=dry@store=empty": "pieces/quickcress-middle-sprout-dry.png",
+    "family:quickcress-middle@growth=sprout@soil=wet": "pieces/quickcress-middle-sprout-wet.png",
+    "family:quickcress-middle@growth=sprout@soil=wet@store=empty": "pieces/quickcress-middle-sprout-wet.png",
+    "family:quickcress-near": "pieces/quickcress-near-bed.png",
+    "family:quickcress-near@growth=ripe@harvest=bare@soil=dry": "pieces/quickcress-near-picked-dry.png",
+    "family:quickcress-near@growth=ripe@harvest=bare@soil=dry@store=empty": "pieces/quickcress-near-picked-dry.png",
+    "family:quickcress-near@growth=ripe@harvest=bare@soil=wet": "pieces/quickcress-near-picked-wet.png",
+    "family:quickcress-near@growth=ripe@harvest=bare@soil=wet@store=empty": "pieces/quickcress-near-picked-wet.png",
+    "family:quickcress-near@growth=ripe@soil=dry": "pieces/quickcress-near-ripe-dry.png",
+    "family:quickcress-near@growth=ripe@soil=dry@store=not%20empty": "pieces/quickcress-near-ripe-dry.png",
+    "family:quickcress-near@growth=ripe@soil=wet": "pieces/quickcress-near-ripe-wet.png",
+    "family:quickcress-near@growth=ripe@soil=wet@store=not%20empty": "pieces/quickcress-near-ripe-wet.png",
+    "family:quickcress-near@growth=seed@soil=dry": "pieces/quickcress-near-seed-dry.png",
+    "family:quickcress-near@growth=seed@soil=dry@store=empty": "pieces/quickcress-near-seed-dry.png",
+    "family:quickcress-near@growth=seed@soil=wet": "pieces/quickcress-near-seed-wet.png",
+    "family:quickcress-near@growth=seed@soil=wet@store=empty": "pieces/quickcress-near-seed-wet.png",
+    "family:quickcress-near@growth=spoiled@harvest=bare@soil=dry": "pieces/quickcress-near-spoiled-dry.png",
+    "family:quickcress-near@growth=spoiled@harvest=bare@soil=dry@store=empty": "pieces/quickcress-near-spoiled-dry.png",
+    "family:quickcress-near@growth=spoiled@harvest=bare@soil=wet": "pieces/quickcress-near-spoiled-wet.png",
+    "family:quickcress-near@growth=spoiled@harvest=bare@soil=wet@store=empty": "pieces/quickcress-near-spoiled-wet.png",
+    "family:quickcress-near@growth=sprout@soil=dry": "pieces/quickcress-near-sprout-dry.png",
+    "family:quickcress-near@growth=sprout@soil=dry@store=empty": "pieces/quickcress-near-sprout-dry.png",
+    "family:quickcress-near@growth=sprout@soil=wet": "pieces/quickcress-near-sprout-wet.png",
+    "family:quickcress-near@growth=sprout@soil=wet@store=empty": "pieces/quickcress-near-sprout-wet.png",
     "family:round": "pieces/grower-round.png",
     "family:spectacles": "pieces/grower-spectacles.png",
     "family:tall": "pieces/grower-tall.png",
@@ -600,5 +557,14 @@
     "thing:wick.well": "pieces/blank.png",
     "thing:wick.whistle": "pieces/whistle.png",
     "you": "pieces/visitor-green.png"
+  },
+  "backdropLight": {
+    "place@light=bright@sky=rain": "#cfd1d2",
+    "place@light=dim@sky=clear": "#d8b9c2",
+    "place@light=dim@sky=rain": "#b8a2b1",
+    "place@light=dark@sky=clear": "#9297c2",
+    "place@light=dark@sky=rain": "#878da9",
+    "place.illuminated": "#9297c2",
+    "place.dark": "#9297c2"
   }
 }
