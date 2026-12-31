@@ -9,8 +9,8 @@
     "check": "bash scripts/check-pack.sh"
   },
   "devDependencies": {
-    "@clockgrove/media-factory": "0.120.0",
-    "clockgrove": "0.605.0",
+    "@clockgrove/media-factory": "0.126.0",
+    "clockgrove": "0.611.0",
     "wrangler": "4.176.0"
   }
 }
